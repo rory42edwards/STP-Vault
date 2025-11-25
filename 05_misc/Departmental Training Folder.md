@@ -1,1 +1,0 @@
-Training Folder Network Location: `W:\Estates & Facilities\Medical Physics\Physics\Radiotherapy\Training`

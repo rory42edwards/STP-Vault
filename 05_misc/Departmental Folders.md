@@ -1,0 +1,2 @@
+Training Folder Network Location: `W:\Estates & Facilities\Medical Physics\Physics\Radiotherapy\Training`
+QA Folder Location: `W:\Estates & Facilities\Medical Physics\Physics\Radiotherapy\QC & Dosimetry\QA Forms`

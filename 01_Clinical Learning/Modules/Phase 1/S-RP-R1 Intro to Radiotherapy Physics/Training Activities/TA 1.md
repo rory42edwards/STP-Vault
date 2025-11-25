@@ -3,7 +3,7 @@ Type: OTA
 Name: Attend a clinical meeting where potential new radiotherapy patients are being discussed with the MDT and reflect on the meeting
 Module: S-RP-R1
 Assessor: MAP
-Status: not started
+Status: in progress
 ---
 # TA 1
 ## Activity to fulfil

@@ -3,7 +3,7 @@ title: Beam Quality
 tags:
 source:
 ---
-# Beam Quality
+# `=this.title`
 Since clinical beams aren't monoenergetic in general, the penetrative qualities can differ. Each modality can have a separate definition/measurement of beam quality
 ## kV Photons
 **Measure of beam quality:** HVL of either aluminium of copper

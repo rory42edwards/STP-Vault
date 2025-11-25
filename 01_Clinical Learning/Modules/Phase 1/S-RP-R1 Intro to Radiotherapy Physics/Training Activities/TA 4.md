@@ -10,6 +10,11 @@ Status: in progress
 Attending at least 2 linac QAs
 ## Evidence Requirements
 Submitted QA form with trainee name. Report on tests performed and rationale for test and tolerance
+
+
+
+
+
 - When? Before
 	- What? 
 		- I will observe quality assurance (QA) for a linac. The physicists will perform mechanical QA for the couch, as well as beam outputs, "standard plans", and the xvi system.

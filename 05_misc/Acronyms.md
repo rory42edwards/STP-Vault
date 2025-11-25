@@ -21,7 +21,7 @@
 | IAEA            | International Atomic Energy Agency                           |
 | IRR             | Ionising Radiation Regulations                               |
 | IR(ME)R         | Ionising Radiation (Medical Exposure) Regulations            |
-| PRV             | Planning Organ at Risk Volume                                |
+| PRV             | Planning organ at Risk Volume                                |
 | CIED            | Cardiac Implantable Electronic Device                        |
 | PPM (CIED type) | Permanent Pacemaker                                          |
 | ICD (CIED type) | Implantable Cardioverter-Defibrillator                       |
@@ -30,3 +30,4 @@
 | RAKR            | Reference Air Kerma Rate                                     |
 | KERMA (kerma)   | Kinetic Energy Released per unit MAss                        |
 | PACS            | Picture Archiving and Communication System                   |
+| CPE             | Charged Particle Equilibrium                                 |

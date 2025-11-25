@@ -1,4 +1,10 @@
-# Calibration Chains
+---
+title: Calibration Chains
+tags:
+source:
+---
+
+# `=this.title`
 ## The Primary Standard
 The primary standard is what *defines* how a gray is measured in certain situations. In individual countries, the standards are all organised into a National Measurement System. The primary standard for different modalities can be different, but there is a direct chain of calibrations from any field instruments, up through tertiary and secondary standards up to the primary standard. This gives the best confidence that we can accurately measure dose (as defined and measured by the primary standard) using whatever field instruments are calibrated, and that those values are comparable to different centres' values, or values from a different time.
 What primary standards do is *realise* a physical quantity of interest from first principles.
