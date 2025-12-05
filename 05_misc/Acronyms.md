@@ -2,8 +2,8 @@
 | Acronym         | Meaning                                                      |
 | :-------------- | :----------------------------------------------------------- |
 | PTCF            | Pressure Temperature Correction Factor                       |
-| FSD             | Focus to source distance                                     |
-| CBCT            | Cone beam CT                                                 |
+| FSD             | Focus to Surface Distance                                    |
+| CBCT            | Cone Beam CT                                                 |
 | SCF             | Supraclavicular fossa                                        |
 | DTA             | Developmental Training Activity                              |
 | OTA             | Observational Training Activity                              |
@@ -31,3 +31,4 @@
 | KERMA (kerma)   | Kinetic Energy Released per unit MAss                        |
 | PACS            | Picture Archiving and Communication System                   |
 | CPE             | Charged Particle Equilibrium                                 |
+| SAD             | Source to Axis Distance                                      |

@@ -3,7 +3,7 @@ Type: OTA
 Name: Observe quality assurance for a LINAC
 Module: S-RP-R1
 Assessor: TR
-Status: in progress
+Status: iterating with assessor
 ---
 # TA 4
 ## Activity to fulfil

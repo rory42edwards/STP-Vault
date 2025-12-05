@@ -3,7 +3,7 @@ Type: OTA
 Name: Observe treatment deliveries for a range of anatomical sites and reflect on the process
 Module: S-RP-R1
 Assessor: DN
-Status: in progress
+Status: iterating with assessor
 ---
 # TA 9
 ## Activity to fulfil

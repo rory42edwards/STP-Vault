@@ -1,7 +1,7 @@
 # Dashboard
 ## Clinical Modules
 ```dataviewjs
-const pages = dv.pages("#clinical_modules")
+const pages = dv.pages("#clinical_modules").sort(p.file)
 dv.table(
 ["Module", "Status", "Phase", "Link"],
 pages.map(p => {

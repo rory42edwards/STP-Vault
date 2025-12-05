@@ -3,7 +3,7 @@ Type: OTA
 Name: Attend a meeting where radiotherapy treatments and/or patients are being discussed with the multidisciplinary radiotherapy team and reflect on the meeting
 Module: S-RP-R1
 Assessor: MAP
-Status: in progress
+Status: complete
 ---
 # TA 2
 ## Activity to fulfil
